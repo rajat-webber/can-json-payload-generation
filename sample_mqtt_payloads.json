@@ -1,0 +1,983 @@
+[
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "BMS_Info_1",
+    "can_id": "0x1801a1f0",
+    "signals": {
+      "BMS_SerialNumber": {
+        "value": "SN1234567890"
+      },
+      "Debug_Raw_Ah": {
+        "value": 1250.5
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "BMS_Info_2",
+    "can_id": "0x1801a1f1",
+    "signals": {
+      "RestartCount": {
+        "value": 3
+      },
+      "Uptime": {
+        "value": 987654
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "BMS_Info_3",
+    "can_id": "0x1801a1f2",
+    "signals": {
+      "Available_Capacity": {
+        "value": 98.4
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "Cell_1_To_4",
+    "can_id": "0x1801a1f3",
+    "signals": {
+      "Cell_1": {
+        "value": 3.65
+      },
+      "Cell_2": {
+        "value": 3.66
+      },
+      "Cell_3": {
+        "value": 3.64
+      },
+      "Cell_4": {
+        "value": 3.67
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "Cell_5_To_8",
+    "can_id": "0x1801a1f4",
+    "signals": {
+      "Cell_5": {
+        "value": 3.63
+      },
+      "Cell_6": {
+        "value": 3.65
+      },
+      "Cell_7": {
+        "value": 3.66
+      },
+      "Cell_8": {
+        "value": 3.62
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "Cell_9_To_12",
+    "can_id": "0x1801a1f5",
+    "signals": {
+      "Cell_9": {
+        "value": 3.61
+      },
+      "Cell_10": {
+        "value": 3.65
+      },
+      "Cell_11": {
+        "value": 3.65
+      },
+      "Cell_12": {
+        "value": 3.65
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "Cell_13_To_16",
+    "can_id": "0x1801a1f6",
+    "signals": {
+      "Cell_13": {
+        "value": 3.65
+      },
+      "Cell_14": {
+        "value": 3.65
+      },
+      "Cell_15": {
+        "value": 3.65
+      },
+      "Cell_16": {
+        "value": 3.65
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "BAT_Volt_Amp",
+    "can_id": "0x1801a1fc",
+    "signals": {
+      "BatteryVoltage": {
+        "value": 400.5
+      },
+      "BatteryCurrent": {
+        "value": 120.7
+      },
+      "ThermalRunawayEarlyWarning": {
+        "value": false
+      },
+      "HighTempStatus": {
+        "value": false
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "Cell_Info",
+    "can_id": "0x1801a1fd",
+    "signals": {
+      "MaxCellVolt": {
+        "value": 3.67
+      },
+      "MinCellVolt": {
+        "value": 3.6
+      },
+      "CellDifference": {
+        "value": 0.07
+      },
+      "AverageVolt": {
+        "value": 3.63
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "BMS_Info_4",
+    "can_id": "0x1801a1fe",
+    "signals": {
+      "uSD_CardStatus": {
+        "value": "OK"
+      },
+      "CAN_ChargerConnectionStatus": {
+        "value": "Connected"
+      },
+      "Cell_1_BalanceStatus": {
+        "value": 3.65
+      },
+      "Cell_2_BalanceStatus": {
+        "value": 3.66
+      },
+      "Cell_3_BalanceStatus": {
+        "value": 3.64
+      },
+      "Cell_4_BalanceStatus": {
+        "value": 3.67
+      },
+      "Cell_5_BalanceStatus": {
+        "value": 3.63
+      },
+      "Cell_6_BalanceStatus": {
+        "value": 3.65
+      },
+      "Cell_7_BalanceStatus": {
+        "value": 3.66
+      },
+      "Cell_8_BalanceStatus": {
+        "value": 3.62
+      },
+      "Cell_9_BalanceStatus": {
+        "value": 3.61
+      },
+      "Cell_10_BalanceStatus": {
+        "value": 3.65
+      },
+      "Cell_11_BalanceStatus": {
+        "value": 3.65
+      },
+      "Cell_12_BalanceStatus": {
+        "value": 3.65
+      },
+      "Cell_13_BalanceStatus": {
+        "value": 3.65
+      },
+      "Cell_14_BalanceStatus": {
+        "value": 3.65
+      },
+      "Cell_15_BalanceStatus": {
+        "value": 3.65
+      },
+      "Cell_16_BalanceStatus": {
+        "value": 3.65
+      },
+      "SOC": {
+        "value": 92.5
+      },
+      "SOH": {
+        "value": 96.3
+      },
+      "BMS_CycleCount": {
+        "value": 450
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "BMS_Info_5",
+    "can_id": "0x1801a1ff",
+    "signals": {
+      "IgnitionStatus": {
+        "value": true
+      },
+      "BMS_State": {
+        "value": "Charging"
+      },
+      "SystemState": {
+        "value": "Normal"
+      },
+      "FullChargeStatus": {
+        "value": false
+      },
+      "CellBalancingTimeoutStatus": {
+        "value": false
+      },
+      "SleepStatus": {
+        "value": false
+      },
+      "HandBreakStatus": {
+        "value": true
+      },
+      "ChargerPinDetection": {
+        "value": true
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "Temperature_Sensor",
+    "can_id": "0x1801a200",
+    "signals": {
+      "TS1": {
+        "value": 25.0
+      },
+      "TS2": {
+        "value": 25.3
+      },
+      "TS3": {
+        "value": 25.1
+      },
+      "TS4": {
+        "value": 24.9
+      },
+      "TS5": {
+        "value": 25.5
+      },
+      "TS6": {
+        "value": 25.2
+      },
+      "AFE_InternalTemperature": {
+        "value": 26.0
+      },
+      "MOSFET_Temperature": {
+        "value": 30.1
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "FaultStatus",
+    "can_id": "0x1801a201",
+    "signals": {
+      "CHGFET_Status": {
+        "value": false
+      },
+      "DSGFET_Status": {
+        "value": true
+      },
+      "SafetyFault": {
+        "value": false
+      },
+      "PermanentFault": {
+        "value": false
+      },
+      "COV": {
+        "value": false
+      },
+      "CUV": {
+        "value": true
+      },
+      "POV": {
+        "value": false
+      },
+      "PUV": {
+        "value": false
+      },
+      "OCC": {
+        "value": false
+      },
+      "OCD": {
+        "value": false
+      },
+      "SCD": {
+        "value": false
+      },
+      "OTC": {
+        "value": false
+      },
+      "OTD": {
+        "value": false
+      },
+      "OTF": {
+        "value": false
+      },
+      "OTINT": {
+        "value": false
+      },
+      "UTC": {
+        "value": false
+      },
+      "UTD": {
+        "value": false
+      },
+      "Reserved_45": {
+        "value": 0
+      },
+      "UTF": {
+        "value": false
+      },
+      "ReverseCurrentFault": {
+        "value": false
+      },
+      "CFETF": {
+        "value": false
+      },
+      "DFETF": {
+        "value": false
+      },
+      "SOV": {
+        "value": false
+      },
+      "SUV": {
+        "value": false
+      },
+      "CellOpenWire": {
+        "value": false
+      },
+      "SCDL": {
+        "value": false
+      },
+      "OCDL": {
+        "value": false
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "BMS_SW_Version",
+    "can_id": "0x1801a202",
+    "signals": {
+      "HW_Version": {
+        "value": "2.1"
+      },
+      "SW_VersionMajor": {
+        "value": 3
+      },
+      "SW_VersionMinor": {
+        "value": 5
+      },
+      "SW_VersionPatches": {
+        "value": 12
+      },
+      "SW_VersionFeature": {
+        "value": "Feature_XYZ"
+      },
+      "Reserved": {
+        "value": 0
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "BMS_ClientVersion",
+    "can_id": "0x1801a203",
+    "signals": {
+      "ClientUniqueNumber": {
+        "value": 987654
+      },
+      "CV_Series": {
+        "value": "Series_1A"
+      },
+      "CV_SW_Updates": {
+        "value": 4
+      },
+      "CV_ConfigUpdateCount": {
+        "value": 7
+      },
+      "CV_MinorUpdates": {
+        "value": 2
+      },
+      "PDU_TempFrom_AFE": {
+        "value": 28.5
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "Charger_WakeUpMSG",
+    "can_id": "0x1806b0c0",
+    "signals": {
+      "WakeUp": {
+        "value": true
+      },
+      "ChargerMAX_Volt": {
+        "value": 450
+      },
+      "ChargerMAX_Current": {
+        "value": 32
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "BMS_To_CHG_Verification",
+    "can_id": "0x1806c1b1",
+    "signals": {
+      "MIn_Pack_Volt": {
+        "value": 395
+      },
+      "Max_Pack_Volt": {
+        "value": 410
+      },
+      "Max_Current": {
+        "value": 30
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "CHG_ACK",
+    "can_id": "0x1806b2c2",
+    "signals": {
+      "Acknowledgement": {
+        "value": true
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "BMS_To_Charger_Communication",
+    "can_id": "0x1806c3b3",
+    "signals": {
+      "CV_SetVoltage": {
+        "value": 405
+      },
+      "CC_SetCurrent": {
+        "value": 28
+      },
+      "Charger_Output_Status": {
+        "value": "Active"
+      },
+      "CommunicationStatus": {
+        "value": "Good"
+      },
+      "BMS_Status": {
+        "value": "OK"
+      },
+      "CellDeepDischarge": {
+        "value": false
+      },
+      "ShortCircuit": {
+        "value": false
+      },
+      "OverDischargeCurrent": {
+        "value": false
+      },
+      "OverChargeCurrent": {
+        "value": false
+      },
+      "PackUnderVoltage": {
+        "value": false
+      },
+      "PackOverVoltage": {
+        "value": false
+      },
+      "UnderTemperatureFault": {
+        "value": false
+      },
+      "OverTemperatureFault": {
+        "value": false
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "Charger_To_BMS_Communication",
+    "can_id": "0x1806b4c4",
+    "signals": {
+      "Charger_Output_Volt": {
+        "value": 410
+      },
+      "Charger_Output_Current": {
+        "value": 30
+      },
+      "OutputUnderVoltage": {
+        "value": false
+      },
+      "OutputOverVoltage": {
+        "value": false
+      },
+      "OutputShortCircuit": {
+        "value": false
+      },
+      "BatteryConnectionStatus": {
+        "value": "Connected"
+      },
+      "Communication_Status": {
+        "value": "Good"
+      },
+      "ChargingStatus": {
+        "value": "Charging"
+      },
+      "OutputOverCurrent": {
+        "value": false
+      },
+      "InputVoltageStatus": {
+        "value": "Normal"
+      },
+      "InputVoltageFault": {
+        "value": false
+      },
+      "TemperatureFault": {
+        "value": false
+      },
+      "HW_Fault": {
+        "value": false
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "TS_Filure_Info",
+    "can_id": "0x1801a204",
+    "signals": {
+      "TS1_FailureCount": {
+        "value": 25.0
+      },
+      "TS2_FailureCount": {
+        "value": 25.3
+      },
+      "TS3_FailureCount": {
+        "value": 25.1
+      },
+      "TS4_FailureCount": {
+        "value": 24.9
+      },
+      "TS5_FailureCount": {
+        "value": 25.5
+      },
+      "TS6_FailureCount": {
+        "value": 25.2
+      },
+      "PDU_TS_FailureCount": {
+        "value": 0
+      },
+      "TS1_FailStatus": {
+        "value": 25.0
+      },
+      "TS2_FailStatus": {
+        "value": 25.3
+      },
+      "TS3_FailStatus": {
+        "value": 25.1
+      },
+      "TS4_FailStatus": {
+        "value": 24.9
+      },
+      "TS5_FailStatus": {
+        "value": 25.5
+      },
+      "TS6_FailStatus": {
+        "value": 25.2
+      },
+      "PDU_TS_FailStatus": {
+        "value": false
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "serial_number_1_Tx",
+    "can_id": "0x18100105",
+    "signals": {
+      "Number_Of_Cells": {
+        "value": 16
+      },
+      "Designed_Ah_Capacity_10mAh": {
+        "value": 25000
+      },
+      "COV_Threshold": {
+        "value": false
+      },
+      "COV_Trigger_Delay_500ms": {
+        "value": false
+      },
+      "COV_Recovery_Threshold": {
+        "value": false
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "NewMessage_0002",
+    "can_id": "0x18100106",
+    "signals": {
+      "COV_Recovery_Delay": {
+        "value": false
+      },
+      "CUV_Threshold": {
+        "value": true
+      },
+      "CUV_Trigger_Delay_500mSec": {
+        "value": true
+      },
+      "CUV_Recovery_Threshold": {
+        "value": false
+      },
+      "Total_Temperature_Senons_Used": {
+        "value": 6
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "NewMessage_0003",
+    "can_id": "0x18100107",
+    "signals": {
+      "Deep_Discharge_Delay": {
+        "value": 1800
+      },
+      "Charge_Term_Min_Cell_Threshold": {
+        "value": 3.1
+      },
+      "OverCurrentInCharge_L_1_Trig_Del": {
+        "value": 200
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "NewMessage_0004",
+    "can_id": "0x18100108",
+    "signals": {
+      "OTC_Threshold": {
+        "value": false
+      },
+      "OTC_Recovery_Threshold": {
+        "value": false
+      },
+      "OTC_Trigger_Delay": {
+        "value": false
+      },
+      "OTD_Threshold": {
+        "value": false
+      },
+      "OTD_Recovery_Threshold": {
+        "value": false
+      },
+      "OTD_Trigger_Delay": {
+        "value": false
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "NewMessage_0005",
+    "can_id": "0x18100109",
+    "signals": {
+      "OTM_Threshold": {
+        "value": 90
+      },
+      "OTM_Recovery_Threshold": {
+        "value": false
+      },
+      "OTM_Trigger_Delay": {
+        "value": 1000
+      },
+      "UTC_Threshold": {
+        "value": false
+      },
+      "UTC_Recovery_Threshold": {
+        "value": false
+      },
+      "UTC_Trigger_Delay": {
+        "value": false
+      },
+      "High_Temp_Fault_Recovery_Thresho": {
+        "value": false
+      },
+      "Max_Temperature_Sensor_Ignore": {
+        "value": 105
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "NewMessage_0006",
+    "can_id": "0x1810010a",
+    "signals": {
+      "UTD_Threshold": {
+        "value": false
+      },
+      "UTD_Recovery_Threshold": {
+        "value": false
+      },
+      "UTD_Trigger_Delay": {
+        "value": false
+      },
+      "Fault_Recovery_Delay": {
+        "value": false
+      },
+      "Safety_Over_Voltage": {
+        "value": 4.3
+      },
+      "Safety_Under_Voltage": {
+        "value": 2.8
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "NewMessage_0007",
+    "can_id": "0x1810010b",
+    "signals": {
+      "CellBalancingDuring_Charge_MaxTh": {
+        "value": 3.65
+      },
+      "CellBalancingDuring_Charge_MinTh": {
+        "value": 3.0
+      },
+      "CellBalanDuringCharge_startDelta": {
+        "value": 0.05
+      },
+      "CellBalanDuringCharge_stopDelta": {
+        "value": 0.01
+      },
+      "CellBalanDuringCharge_OnTime": {
+        "value": 3600
+      },
+      "CellBalanDuringCharge_OffTime": {
+        "value": 600
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "NewMessage_0008",
+    "can_id": "0x1810010c",
+    "signals": {
+      "ThermRunawayAbsoluMaxTemp_Thresh": {
+        "value": 120
+      },
+      "ThermRunaway_dT_Threshold": {
+        "value": 5
+      },
+      "ThermRunaway_Trigger_Delay": {
+        "value": 2000
+      },
+      "High_Temp_Fault_Threshold": {
+        "value": 95
+      },
+      "High_Temp_Trigger_Delay": {
+        "value": 1500
+      },
+      "ThermRunaway_Recovery_Threshold": {
+        "value": false
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "NewMessage_0009",
+    "can_id": "0x1810010d",
+    "signals": {
+      "Current_Gain": {
+        "value": 1.0
+      },
+      "Scd": {
+        "value": false
+      },
+      "BMS_Series": {
+        "value": "Series_X"
+      },
+      "Config_Modify_Count": {
+        "value": 5
+      },
+      "CRC8_Data1": {
+        "value": 163
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "NewMessage_0010",
+    "can_id": "0x1810010e",
+    "signals": {
+      "POV_Threshold_10mV": {
+        "value": false
+      },
+      "POV_Recovery_Threshold_10mV": {
+        "value": false
+      },
+      "PUV_Threshold_10mV": {
+        "value": false
+      },
+      "PUV_Recovery_Threshold_10mV": {
+        "value": false
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "NewMessage_0011",
+    "can_id": "0x1810010f",
+    "signals": {
+      "Feature_Control_1": {
+        "value": true
+      },
+      "PDS_Time_10mSec": {
+        "value": 100
+      },
+      "Client_Unique_Number": {
+        "value": 123456
+      },
+      "BMS_Config_Update_Count": {
+        "value": 12
+      },
+      "Feature_Control_2": {
+        "value": false
+      },
+      "CRC8_Data_2": {
+        "value": 183
+      }
+    }
+  },
+  {
+    "timestamp": 1717843369000,
+    "tenant_id": "cust01",
+    "project_id": "proj001",
+    "device_id": "dev002",
+    "message_name": "NewMessage_0012",
+    "can_id": "0x18100110",
+    "signals": {
+      "OCD_1_Threshold": {
+        "value": false
+      },
+      "OCD_1_Trigger_Delay": {
+        "value": false
+      },
+      "OCD_2_Threshold": {
+        "value": false
+      },
+      "OverCurrent_In_Charge_L_2": {
+        "value": 550
+      },
+      "OverCurrent_In_Charge_L_1_Thresh": {
+        "value": 520
+      }
+    }
+  }
+]
